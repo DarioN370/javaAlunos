@@ -1,0 +1,23 @@
+Atributos são as caracteristicas de um objeto, tambem podem ser chamados de variaveis... no caso desse codigo, são as variaveis NOME, IDADE e CURSO.
+________________________________________________________
+
+exemplo
+class cão{
+    //Atributos = CARACTERISTICAS
+    String = raça;
+    String = nome;
+    int = idade;
+
+    //Métodos = AÇÕES
+    latir(){
+
+    }
+
+    pular(){
+
+    }
+
+    brincar(){
+
+    }
+}
